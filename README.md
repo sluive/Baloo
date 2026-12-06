@@ -31,8 +31,8 @@ on that experience.
 - Model charges and charge redistribution across a molecule, clearly labelled as model results
 - Structures from atoms alone: from a list of atoms (optionally with rough, hand-drawn
   positions), Baloo approximates how each atom settles among its neighbours and proposes a
-  structure, preferring the lowest-energy arrangement. It can also build from larger units:
-  chemical fragments or [quantum cubi](docs/QUANTUM_CUBI.md).
+  structure, preferring the lowest-energy arrangement. For this, fragment approaches or the
+  [Quantum Cubi](docs/QUANTUM_CUBI.md) approach from Q-Vis are used.
 
 ## Licence
 
