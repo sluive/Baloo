@@ -1,0 +1,28 @@
+# Baloo
+
+**A molecular graph solver built on relativistic atoms.**
+
+Baloo describes a molecule as a graph: atoms are nodes, bonds and contacts are edges. Each atom
+is treated with the relativistic atomic solver
+[dirac-slater](https://github.com/sluive/dirac-slater), and the graph decides how the atoms feel
+their neighbours.
+
+The aim is a fast, transparent model of how charge and electronic structure redistribute across
+a molecule, including molecules with transition metals, where relativity matters. Baloo is
+meant to complement, not replace, molecular quantum-chemistry codes.
+
+## Status
+
+Early development. Nothing is released yet. Updates will appear here as occasional, limited
+releases.
+
+## Planned
+
+- Molecular graphs from XYZ structures (bonds, metal–ligand hapticity, through-space contacts)
+- Relativistic atomic data per element from dirac-slater (Dirac, ZORA, X2C, DKH)
+- Atoms that respond to their neighbours in the graph
+- Model charges and charge redistribution across a molecule, clearly labelled as model results
+
+## Licence
+
+MIT. See [LICENSE](LICENSE).
