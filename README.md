@@ -18,6 +18,11 @@ Why the name? See [How Baloo got his job](STORY.md).
 Early development. Nothing is released yet. Updates will appear here as occasional, limited
 releases.
 
+Part of the foundation already exists. Q-Vis, our separate tool for analysing reaction paths,
+already contains and tests building the molecular graph from a structure (bonds, metal–ligand
+hapticity, fragments) and the solver that distributes charge flow over that graph. Baloo builds
+on that experience.
+
 ## Planned
 
 - Molecular graphs from XYZ structures (bonds, metal–ligand hapticity, through-space contacts)
