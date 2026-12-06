@@ -11,6 +11,8 @@ The aim is a fast, transparent model of how charge and electronic structure redi
 a molecule, including molecules with transition metals, where relativity matters. Baloo is
 meant to complement, not replace, molecular quantum-chemistry codes.
 
+Why the name? See [How Baloo got his job](STORY.md).
+
 ## Status
 
 Early development. Nothing is released yet. Updates will appear here as occasional, limited
